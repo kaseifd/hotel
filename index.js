@@ -6,5 +6,8 @@ const app = express()
 app.get("/", (req, res)=> {
     res.send("hola")
 })
+app.get("/edit-client", (req, res)=> {
+    res.send("cliente editado")
+})
 
 app.listen(3000)
