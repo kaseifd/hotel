@@ -8,7 +8,11 @@ app.get("/regist-client", (req, res)=> {
     res.send("Cliente registrado")
 })
 app.get("/edit-client", (req, res)=> {
-    res.send("cliente editado")
+    res.send("Cliente editado")
+})
+
+app.get("/check-in", (req, res)=> {
+    res.send("Ha llegado el cliente")
 })
 
 app.listen(3000)
