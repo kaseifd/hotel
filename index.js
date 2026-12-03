@@ -11,4 +11,8 @@ app.get("/edit-client", (req, res)=> {
     res.send("cliente editado")
 })
 
+app.get("/check-out", (req,res)=>{
+    res.send("Has hecho correctamente el checkout")
+})
+
 app.listen(3000)
