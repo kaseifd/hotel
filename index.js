@@ -4,6 +4,10 @@ import {MongoClient} from "mongodb"
 
 const app = express()
 
+app.use(c())
+app.use(express.urlencoded({extended:false}))
+app.use(express.json())
+
 app.get("/regist-client", (req, res)=> {
     res.send("Cliente registrado")
 })
